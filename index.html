@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro del Polo Nord — Consegne di Babbo Natale</title>
+  <!-- Indizio 1 (nel <head>): il reparto logistica usa il prefisso PN-2026 -->
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f7f5;
+      color: #1e293b;
+      margin: 0;
+      padding: 2rem;
+    }
+    .card {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+    h1 {
+      margin-top: 0;
+      color: #991b1b;
+    }
+    .hero {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+      margin: 1rem 0 1.5rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 0.65rem 0.8rem;
+      text-align: left;
+    }
+    th {
+      background: #14532d;
+      color: #ffffff;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Registro delle Consegne — Polo Nord</h1>
+    <p>Riepilogo dimostrativo (dati fittizi per esercitazione HTML) dei turni degli elfi e delle tappe della slitta.</p>
+
+    <img class="hero" src="assets/laboratorio.jpg" alt="Elfi e Babbo Natale al lavoro nel laboratorio del Polo Nord">
+
+    <!-- Indizio 2: controlla la colonna "Stato" della tabella e cerca la parola chiave in minuscolo -->
+    <table>
+      <thead>
+        <tr>
+          <th>Elfo responsabile</th>
+          <th>Area / Città</th>
+          <th>Bambini assegnati</th>
+          <th>Regalo principale</th>
+          <th>Stato</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Briciola</td>
+          <td>Verona</td>
+          <td>14</td>
+          <td>Puzzle in legno</td>
+          <td>Pronto</td>
+        </tr>
+        <tr>
+          <td>Pigna</td>
+          <td>Trento</td>
+          <td>9</td>
+          <td>Set acquerelli</td>
+          <td>In spedizione</td>
+        </tr>
+        <tr>
+          <td>Fiocco</td>
+          <td>Bologna</td>
+          <td>12</td>
+          <td>Mappamondo interattivo</td>
+          <td>Consegnato</td>
+        </tr>
+        <tr>
+          <td>Castagna</td>
+          <td>Torino</td>
+          <td>11</td>
+          <td>Libro di astronomia</td>
+          <td>Da verificare</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Indizio 3 (chiave finale): POLO-NORD-2026 | Nota: nessun dato reale, solo nomi di fantasia -->
+  </main>
+</body>
+</html>
